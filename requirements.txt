@@ -8,3 +8,4 @@ statsmodels==0.14.6
 ipykernel==7.2.0
 mlflow==3.12.0
 streamlit==1.68.0
+pytest
